@@ -1,0 +1,492 @@
+{
+  "training": {
+    "epochs": 120,
+    "learning_rate": 0.01,
+    "l2": 0.002,
+    "elapsed_seconds": 44.24
+  },
+  "splits": {
+    "train": {
+      "boards": 80,
+      "sources": [
+        "blue-polymer",
+        "graphite-mat",
+        "gray-board",
+        "green-plastic",
+        "plum-rubber",
+        "stone-foam",
+        "warm-fiber",
+        "zinc-bench"
+      ]
+    },
+    "val": {
+      "boards": 24,
+      "sources": [
+        "navy-polymer",
+        "sand-foam",
+        "steel-jig"
+      ]
+    }
+  },
+  "selection_rule": "Minimize false approvals, then twice false rejections plus reviews. Ties favor higher raw slot accuracy, lower slot cross-entropy, and higher threshold.",
+  "chosen": {
+    "feature_set": "shape",
+    "threshold": 0.45,
+    "slot_accuracy": 0.8958333333333334,
+    "slot_cross_entropy": 0.26126909255981445,
+    "false_approvals": 0,
+    "false_rejections": 4,
+    "reviews": 0,
+    "correct_automatic": 20,
+    "correct_approvals": 2
+  },
+  "candidates": [
+    {
+      "feature_set": "gray",
+      "features_per_slot_rotation": 256,
+      "thresholds": [
+        {
+          "feature_set": "gray",
+          "threshold": 0.35,
+          "slot_accuracy": 0.3194444444444444,
+          "slot_cross_entropy": 1.5313000679016113,
+          "false_approvals": 0,
+          "false_rejections": 1,
+          "reviews": 15,
+          "correct_automatic": 8,
+          "correct_approvals": 0
+        },
+        {
+          "feature_set": "gray",
+          "threshold": 0.4,
+          "slot_accuracy": 0.3194444444444444,
+          "slot_cross_entropy": 1.5313000679016113,
+          "false_approvals": 0,
+          "false_rejections": 1,
+          "reviews": 22,
+          "correct_automatic": 1,
+          "correct_approvals": 0
+        },
+        {
+          "feature_set": "gray",
+          "threshold": 0.45,
+          "slot_accuracy": 0.3194444444444444,
+          "slot_cross_entropy": 1.5313000679016113,
+          "false_approvals": 0,
+          "false_rejections": 0,
+          "reviews": 24,
+          "correct_automatic": 0,
+          "correct_approvals": 0
+        },
+        {
+          "feature_set": "gray",
+          "threshold": 0.5,
+          "slot_accuracy": 0.3194444444444444,
+          "slot_cross_entropy": 1.5313000679016113,
+          "false_approvals": 0,
+          "false_rejections": 0,
+          "reviews": 24,
+          "correct_automatic": 0,
+          "correct_approvals": 0
+        },
+        {
+          "feature_set": "gray",
+          "threshold": 0.55,
+          "slot_accuracy": 0.3194444444444444,
+          "slot_cross_entropy": 1.5313000679016113,
+          "false_approvals": 0,
+          "false_rejections": 0,
+          "reviews": 24,
+          "correct_automatic": 0,
+          "correct_approvals": 0
+        },
+        {
+          "feature_set": "gray",
+          "threshold": 0.6,
+          "slot_accuracy": 0.3194444444444444,
+          "slot_cross_entropy": 1.5313000679016113,
+          "false_approvals": 0,
+          "false_rejections": 0,
+          "reviews": 24,
+          "correct_automatic": 0,
+          "correct_approvals": 0
+        },
+        {
+          "feature_set": "gray",
+          "threshold": 0.65,
+          "slot_accuracy": 0.3194444444444444,
+          "slot_cross_entropy": 1.5313000679016113,
+          "false_approvals": 0,
+          "false_rejections": 0,
+          "reviews": 24,
+          "correct_automatic": 0,
+          "correct_approvals": 0
+        },
+        {
+          "feature_set": "gray",
+          "threshold": 0.7,
+          "slot_accuracy": 0.3194444444444444,
+          "slot_cross_entropy": 1.5313000679016113,
+          "false_approvals": 0,
+          "false_rejections": 0,
+          "reviews": 24,
+          "correct_automatic": 0,
+          "correct_approvals": 0
+        },
+        {
+          "feature_set": "gray",
+          "threshold": 0.75,
+          "slot_accuracy": 0.3194444444444444,
+          "slot_cross_entropy": 1.5313000679016113,
+          "false_approvals": 0,
+          "false_rejections": 0,
+          "reviews": 24,
+          "correct_automatic": 0,
+          "correct_approvals": 0
+        },
+        {
+          "feature_set": "gray",
+          "threshold": 0.8,
+          "slot_accuracy": 0.3194444444444444,
+          "slot_cross_entropy": 1.5313000679016113,
+          "false_approvals": 0,
+          "false_rejections": 0,
+          "reviews": 24,
+          "correct_automatic": 0,
+          "correct_approvals": 0
+        },
+        {
+          "feature_set": "gray",
+          "threshold": 0.85,
+          "slot_accuracy": 0.3194444444444444,
+          "slot_cross_entropy": 1.5313000679016113,
+          "false_approvals": 0,
+          "false_rejections": 0,
+          "reviews": 24,
+          "correct_automatic": 0,
+          "correct_approvals": 0
+        },
+        {
+          "feature_set": "gray",
+          "threshold": 0.9,
+          "slot_accuracy": 0.3194444444444444,
+          "slot_cross_entropy": 1.5313000679016113,
+          "false_approvals": 0,
+          "false_rejections": 0,
+          "reviews": 24,
+          "correct_automatic": 0,
+          "correct_approvals": 0
+        },
+        {
+          "feature_set": "gray",
+          "threshold": 0.95,
+          "slot_accuracy": 0.3194444444444444,
+          "slot_cross_entropy": 1.5313000679016113,
+          "false_approvals": 0,
+          "false_rejections": 0,
+          "reviews": 24,
+          "correct_automatic": 0,
+          "correct_approvals": 0
+        }
+      ]
+    },
+    {
+      "feature_set": "shape",
+      "features_per_slot_rotation": 54,
+      "thresholds": [
+        {
+          "feature_set": "shape",
+          "threshold": 0.35,
+          "slot_accuracy": 0.8958333333333334,
+          "slot_cross_entropy": 0.26126909255981445,
+          "false_approvals": 0,
+          "false_rejections": 4,
+          "reviews": 0,
+          "correct_automatic": 20,
+          "correct_approvals": 2
+        },
+        {
+          "feature_set": "shape",
+          "threshold": 0.4,
+          "slot_accuracy": 0.8958333333333334,
+          "slot_cross_entropy": 0.26126909255981445,
+          "false_approvals": 0,
+          "false_rejections": 4,
+          "reviews": 0,
+          "correct_automatic": 20,
+          "correct_approvals": 2
+        },
+        {
+          "feature_set": "shape",
+          "threshold": 0.45,
+          "slot_accuracy": 0.8958333333333334,
+          "slot_cross_entropy": 0.26126909255981445,
+          "false_approvals": 0,
+          "false_rejections": 4,
+          "reviews": 0,
+          "correct_automatic": 20,
+          "correct_approvals": 2
+        },
+        {
+          "feature_set": "shape",
+          "threshold": 0.5,
+          "slot_accuracy": 0.8958333333333334,
+          "slot_cross_entropy": 0.26126909255981445,
+          "false_approvals": 0,
+          "false_rejections": 4,
+          "reviews": 2,
+          "correct_automatic": 18,
+          "correct_approvals": 2
+        },
+        {
+          "feature_set": "shape",
+          "threshold": 0.55,
+          "slot_accuracy": 0.8958333333333334,
+          "slot_cross_entropy": 0.26126909255981445,
+          "false_approvals": 0,
+          "false_rejections": 4,
+          "reviews": 4,
+          "correct_automatic": 16,
+          "correct_approvals": 2
+        },
+        {
+          "feature_set": "shape",
+          "threshold": 0.6,
+          "slot_accuracy": 0.8958333333333334,
+          "slot_cross_entropy": 0.26126909255981445,
+          "false_approvals": 0,
+          "false_rejections": 3,
+          "reviews": 9,
+          "correct_automatic": 12,
+          "correct_approvals": 1
+        },
+        {
+          "feature_set": "shape",
+          "threshold": 0.65,
+          "slot_accuracy": 0.8958333333333334,
+          "slot_cross_entropy": 0.26126909255981445,
+          "false_approvals": 0,
+          "false_rejections": 2,
+          "reviews": 12,
+          "correct_automatic": 10,
+          "correct_approvals": 1
+        },
+        {
+          "feature_set": "shape",
+          "threshold": 0.7,
+          "slot_accuracy": 0.8958333333333334,
+          "slot_cross_entropy": 0.26126909255981445,
+          "false_approvals": 0,
+          "false_rejections": 1,
+          "reviews": 15,
+          "correct_automatic": 8,
+          "correct_approvals": 1
+        },
+        {
+          "feature_set": "shape",
+          "threshold": 0.75,
+          "slot_accuracy": 0.8958333333333334,
+          "slot_cross_entropy": 0.26126909255981445,
+          "false_approvals": 0,
+          "false_rejections": 0,
+          "reviews": 19,
+          "correct_automatic": 5,
+          "correct_approvals": 1
+        },
+        {
+          "feature_set": "shape",
+          "threshold": 0.8,
+          "slot_accuracy": 0.8958333333333334,
+          "slot_cross_entropy": 0.26126909255981445,
+          "false_approvals": 0,
+          "false_rejections": 0,
+          "reviews": 22,
+          "correct_automatic": 2,
+          "correct_approvals": 1
+        },
+        {
+          "feature_set": "shape",
+          "threshold": 0.85,
+          "slot_accuracy": 0.8958333333333334,
+          "slot_cross_entropy": 0.26126909255981445,
+          "false_approvals": 0,
+          "false_rejections": 0,
+          "reviews": 23,
+          "correct_automatic": 1,
+          "correct_approvals": 1
+        },
+        {
+          "feature_set": "shape",
+          "threshold": 0.9,
+          "slot_accuracy": 0.8958333333333334,
+          "slot_cross_entropy": 0.26126909255981445,
+          "false_approvals": 0,
+          "false_rejections": 0,
+          "reviews": 23,
+          "correct_automatic": 1,
+          "correct_approvals": 1
+        },
+        {
+          "feature_set": "shape",
+          "threshold": 0.95,
+          "slot_accuracy": 0.8958333333333334,
+          "slot_cross_entropy": 0.26126909255981445,
+          "false_approvals": 0,
+          "false_rejections": 0,
+          "reviews": 24,
+          "correct_automatic": 0,
+          "correct_approvals": 0
+        }
+      ]
+    },
+    {
+      "feature_set": "gray_hog_shape",
+      "features_per_slot_rotation": 1210,
+      "thresholds": [
+        {
+          "feature_set": "gray_hog_shape",
+          "threshold": 0.35,
+          "slot_accuracy": 0.8472222222222222,
+          "slot_cross_entropy": 0.386926531791687,
+          "false_approvals": 1,
+          "false_rejections": 4,
+          "reviews": 0,
+          "correct_automatic": 19,
+          "correct_approvals": 2
+        },
+        {
+          "feature_set": "gray_hog_shape",
+          "threshold": 0.4,
+          "slot_accuracy": 0.8472222222222222,
+          "slot_cross_entropy": 0.386926531791687,
+          "false_approvals": 1,
+          "false_rejections": 4,
+          "reviews": 0,
+          "correct_automatic": 19,
+          "correct_approvals": 2
+        },
+        {
+          "feature_set": "gray_hog_shape",
+          "threshold": 0.45,
+          "slot_accuracy": 0.8472222222222222,
+          "slot_cross_entropy": 0.386926531791687,
+          "false_approvals": 1,
+          "false_rejections": 4,
+          "reviews": 0,
+          "correct_automatic": 19,
+          "correct_approvals": 2
+        },
+        {
+          "feature_set": "gray_hog_shape",
+          "threshold": 0.5,
+          "slot_accuracy": 0.8472222222222222,
+          "slot_cross_entropy": 0.386926531791687,
+          "false_approvals": 1,
+          "false_rejections": 4,
+          "reviews": 1,
+          "correct_automatic": 18,
+          "correct_approvals": 2
+        },
+        {
+          "feature_set": "gray_hog_shape",
+          "threshold": 0.55,
+          "slot_accuracy": 0.8472222222222222,
+          "slot_cross_entropy": 0.386926531791687,
+          "false_approvals": 1,
+          "false_rejections": 3,
+          "reviews": 4,
+          "correct_automatic": 16,
+          "correct_approvals": 2
+        },
+        {
+          "feature_set": "gray_hog_shape",
+          "threshold": 0.6,
+          "slot_accuracy": 0.8472222222222222,
+          "slot_cross_entropy": 0.386926531791687,
+          "false_approvals": 0,
+          "false_rejections": 2,
+          "reviews": 11,
+          "correct_automatic": 11,
+          "correct_approvals": 2
+        },
+        {
+          "feature_set": "gray_hog_shape",
+          "threshold": 0.65,
+          "slot_accuracy": 0.8472222222222222,
+          "slot_cross_entropy": 0.386926531791687,
+          "false_approvals": 0,
+          "false_rejections": 2,
+          "reviews": 15,
+          "correct_automatic": 7,
+          "correct_approvals": 1
+        },
+        {
+          "feature_set": "gray_hog_shape",
+          "threshold": 0.7,
+          "slot_accuracy": 0.8472222222222222,
+          "slot_cross_entropy": 0.386926531791687,
+          "false_approvals": 0,
+          "false_rejections": 2,
+          "reviews": 16,
+          "correct_automatic": 6,
+          "correct_approvals": 1
+        },
+        {
+          "feature_set": "gray_hog_shape",
+          "threshold": 0.75,
+          "slot_accuracy": 0.8472222222222222,
+          "slot_cross_entropy": 0.386926531791687,
+          "false_approvals": 0,
+          "false_rejections": 2,
+          "reviews": 16,
+          "correct_automatic": 6,
+          "correct_approvals": 1
+        },
+        {
+          "feature_set": "gray_hog_shape",
+          "threshold": 0.8,
+          "slot_accuracy": 0.8472222222222222,
+          "slot_cross_entropy": 0.386926531791687,
+          "false_approvals": 0,
+          "false_rejections": 2,
+          "reviews": 17,
+          "correct_automatic": 5,
+          "correct_approvals": 1
+        },
+        {
+          "feature_set": "gray_hog_shape",
+          "threshold": 0.85,
+          "slot_accuracy": 0.8472222222222222,
+          "slot_cross_entropy": 0.386926531791687,
+          "false_approvals": 0,
+          "false_rejections": 2,
+          "reviews": 18,
+          "correct_automatic": 4,
+          "correct_approvals": 1
+        },
+        {
+          "feature_set": "gray_hog_shape",
+          "threshold": 0.9,
+          "slot_accuracy": 0.8472222222222222,
+          "slot_cross_entropy": 0.386926531791687,
+          "false_approvals": 0,
+          "false_rejections": 0,
+          "reviews": 21,
+          "correct_automatic": 3,
+          "correct_approvals": 0
+        },
+        {
+          "feature_set": "gray_hog_shape",
+          "threshold": 0.95,
+          "slot_accuracy": 0.8472222222222222,
+          "slot_cross_entropy": 0.386926531791687,
+          "false_approvals": 0,
+          "false_rejections": 0,
+          "reviews": 22,
+          "correct_automatic": 2,
+          "correct_approvals": 0
+        }
+      ]
+    }
+  ]
+}

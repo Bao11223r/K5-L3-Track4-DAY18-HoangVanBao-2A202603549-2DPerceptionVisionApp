@@ -1,0 +1,36 @@
+KitCheck | held-out test
+Checkpoint SHA-256: 4acfb7f55cad090bdff7c7f30dfe4e3db291116bbbc2f5507fd2b92e340e55b1
+Manifest SHA-256: 0300f02aaa471440b1860843effb65b90b43a1faaeab92329eeab24af306d676
+Threshold: 0.450000
+Sources: linen-fiber, pewter-cast, teal-rubber
+Boards: 24 | Slots: 144
+Kit decision accuracy (review is a deferral): 0.791667 (19/24)
+False approvals: 2/18 incomplete boards
+Manual review: 1/24 boards, 1/144 slots
+Slot argmax accuracy: 0.909722 (131/144)
+Slot coverage: 0.993056 (143/144)
+Accuracy among accepted slots: 0.909091 (130/143)
+
+Kit decisions (actual rows, app columns)
+actual/app      complete  incomplete      review
+complete               4           2           0
+incomplete             2          15           1
+
+Slot argmax confusion
+actual/pred      empty    washer       nut     screw
+empty               30         0         0         0
+washer               0        40         5         0
+nut                  0         8        22         0
+screw                0         0         0        39
+
+Slot confusion at threshold
+actual/pred      empty    washer       nut     screw    review
+empty               30         0         0         0         0
+washer               0        40         5         0         0
+nut                  0         8        21         0         1
+screw                0         0         0        39         0
+
+Per-source kit decisions
+linen-fiber: 5/8 exact | 1 false approvals | 1 reviews
+pewter-cast: 8/8 exact | 0 false approvals | 0 reviews
+teal-rubber: 6/8 exact | 1 false approvals | 0 reviews
